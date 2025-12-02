@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | PakHealth Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="blog">
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-card">
+      <div class="doctor-sticker doctor-sticker--lg" aria-hidden="true">
+        <span class="sticker-icon">🩺</span>
+        <span class="sticker-initials">PH</span>
+      </div>
+      <p>Loading doctor insights...</p>
+    </div>
+  </div>
+  <header class="top-nav">
+    <div class="logo">Pak<span>Health</span> Connect</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#find-doctors">Find Doctors</a>
+      <a href="index.html#specialties">Specialties</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="open-auth" data-modal="patient-login">Login / Signup</a>
+    </nav>
+    <button class="mobile-menu" id="mobileMenuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="index.html">Home</a>
+    <a href="index.html#find-doctors">Find Doctors</a>
+    <a href="index.html#specialties">Specialties</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" class="open-auth" data-modal="patient-login">Login / Signup</a>
+  </div>
+
+  <section class="page-hero" data-animate>
+    <h1>Health Insights for Pakistan</h1>
+    <p>Doctor-written guides on preventive care, nutrition, and mental health.</p>
+  </section>
+
+  <section class="content-section" data-animate>
+    <div class="blog-grid">
+      <article class="blog-card">
+        <h3>Heart Health Checklist for Karachi Professionals</h3>
+        <p>Cardiologist Dr. Fahad Siddiqui shares easy lifestyle changes for busy executives tackling stress, salt, and pollution.</p>
+        <a href="#">Read Article →</a>
+      </article>
+      <article class="blog-card">
+        <h3>Dermatology Tips for Lahore’s Climate</h3>
+        <p>Dermatologist Dr. Ayesha Khan explains humidity-proof routines, sun care, and when to seek clinical support.</p>
+        <a href="#">Read Article →</a>
+      </article>
+      <article class="blog-card">
+        <h3>Vaccination Schedule for Pakistani Kids</h3>
+        <p>Pediatrician Dr. Sana Malik lists EPI recommendations, boosters, and travel vaccines for families moving abroad.</p>
+        <a href="#">Read Article →</a>
+      </article>
+      <article class="blog-card">
+        <h3>Managing Migraine Triggers</h3>
+        <p>Neurologist Dr. Hamza Qureshi guides patients on tracking triggers, diet tweaks, and when to consider specialist care.</p>
+        <a href="#">Read Article →</a>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Pak<span>Health</span> Connect</div>
+        <p>Connecting Pakistani families with compassionate doctors nationwide.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <path d="M16 11.37a4 4 0 1 1-2.94-2.94"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2c-1.1 0-2 .9-2 2v7h-4v-14h4v2.1"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="index.html#find-doctors">Find Doctors</a>
+        <a href="#" class="open-auth" data-modal="patient-login">Patient Login</a>
+        <a href="#" class="open-auth" data-modal="doctor-login">Doctor Login</a>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email address" required>
+          <button class="btn primary full-width">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright">© 2025 PakHealth Connect. All rights reserved.</p>
+  </footer>
+
+  <div id="modalContainer"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+

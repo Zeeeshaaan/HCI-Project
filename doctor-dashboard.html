@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Dashboard | PakHealth Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="doctor-dashboard">
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-card">
+      <div class="doctor-sticker doctor-sticker--lg" aria-hidden="true">
+        <span class="sticker-icon">🩺</span>
+        <span class="sticker-initials">PH</span>
+      </div>
+      <p>Syncing appointments...</p>
+    </div>
+  </div>
+  <header class="top-nav">
+    <div class="logo">Pak<span>Health</span> Connect</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <button class="btn logout" id="doctorLogout">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path>
+        </svg>
+        Logout
+      </button>
+    </nav>
+    <button class="mobile-menu" id="mobileMenuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button class="btn logout" id="doctorLogoutMobile">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path>
+      </svg>
+      Logout
+    </button>
+  </div>
+
+  <section class="dashboard" data-animate>
+    <div class="dashboard-header">
+      <div>
+        <p class="eyebrow">Doctor workspace</p>
+        <h1 id="doctorNameHeadline">Doctor</h1>
+      </div>
+      <div>
+        <p id="doctorStats"></p>
+      </div>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="card profile-card">
+        <div class="profile-header">
+          <div class="profile-avatar">
+            <span id="doctorInitials">D</span>
+          </div>
+          <div>
+            <h2 id="doctorProfileName">Doctor Name</h2>
+            <p id="doctorProfileSpecialty">Specialty</p>
+            <p id="doctorProfileCity">City</p>
+            <p id="doctorProfileEmail">email@example.com</p>
+          </div>
+        </div>
+        <h3>My Profile</h3>
+        <div class="profile-info">
+          <div class="info-item">
+            <strong>Experience:</strong>
+            <span id="doctorProfileExperience">-</span>
+          </div>
+          <div class="info-item">
+            <strong>Education:</strong>
+            <span id="doctorProfileEducation">-</span>
+          </div>
+          <div class="info-item">
+            <strong>Consultation Fee:</strong>
+            <span id="doctorProfileFee">-</span>
+          </div>
+          <div class="info-item">
+            <strong>Working Hours:</strong>
+            <span id="doctorProfileHours">-</span>
+          </div>
+          <div class="info-item">
+            <strong>Rating:</strong>
+            <span id="doctorProfileRating">-</span>
+          </div>
+        </div>
+        <div class="profile-about">
+          <h4>About</h4>
+          <p id="doctorProfileAbout">-</p>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Incoming Appointments</h3>
+        <div id="doctorAppointments" class="timeline"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p style="text-align:center;color:#94a3b8;">Need assistance? Email doctors@pakhealthconnect.pk</p>
+  </footer>
+
+  <div id="modalContainer"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
+

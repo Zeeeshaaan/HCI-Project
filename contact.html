@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | PakHealth Connect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-card">
+      <div class="doctor-sticker doctor-sticker--lg" aria-hidden="true">
+        <span class="sticker-icon">🩺</span>
+        <span class="sticker-initials">PH</span>
+      </div>
+      <p>Opening support desk...</p>
+    </div>
+  </div>
+  <header class="top-nav">
+    <div class="logo">Pak<span>Health</span> Connect</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#find-doctors">Find Doctors</a>
+      <a href="index.html#specialties">Specialties</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="open-auth" data-modal="patient-login">Login / Signup</a>
+    </nav>
+    <button class="mobile-menu" id="mobileMenuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="index.html">Home</a>
+    <a href="index.html#find-doctors">Find Doctors</a>
+    <a href="index.html#specialties">Specialties</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" class="open-auth" data-modal="patient-login">Login / Signup</a>
+  </div>
+
+  <section class="page-hero" data-animate>
+    <h1>Contact PakHealth Connect</h1>
+    <p>We respond within 24 hours for all patient and doctor inquiries.</p>
+  </section>
+
+  <section class="content-section" data-animate>
+    <div class="contact-wrapper">
+      <form class="card" id="contactForm">
+        <h2>Send Us a Message</h2>
+        <div class="form-group">
+          <label for="contactName">Name</label>
+          <input type="text" id="contactName" required>
+        </div>
+        <div class="form-group">
+          <label for="contactEmail">Email</label>
+          <input type="email" id="contactEmail" required>
+        </div>
+        <div class="form-group">
+          <label for="contactMessage">Message</label>
+          <textarea id="contactMessage" rows="4" required></textarea>
+        </div>
+        <button class="btn primary full-width">Submit</button>
+      </form>
+      <div class="card">
+        <h2>Visit Our Karachi HQ</h2>
+        <p>12th Floor, Ocean Mall, Khayaban-e-Iqbal, Clifton, Karachi.</p>
+        <p><strong>Phone:</strong> +92 21 3890 1111</p>
+        <p><strong>Email:</strong> care@pakhealthconnect.pk</p>
+        <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115828.50053096241!2d66.94224835365008!3d24.86073429865319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33d7dc747dd85%3A0xa5685b8eaf0da822!2sClifton%2C%20Karachi!5e0!3m2!1sen!2s!4v1700000000000" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Pak<span>Health</span> Connect</div>
+        <p>Connecting Pakistani families with compassionate doctors nationwide.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <path d="M16 11.37a4 4 0 1 1-2.94-2.94"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2c-1.1 0-2 .9-2 2v7h-4v-14h4v2.1"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="index.html#find-doctors">Find Doctors</a>
+        <a href="#" class="open-auth" data-modal="patient-login">Patient Login</a>
+        <a href="#" class="open-auth" data-modal="doctor-login">Doctor Login</a>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email address" required>
+          <button class="btn primary full-width">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright">© 2025 PakHealth Connect. All rights reserved.</p>
+  </footer>
+
+  <div id="modalContainer"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+

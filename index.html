@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PakHealth Connect | Doctor Appointment Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-card">
+      <div class="doctor-sticker doctor-sticker--lg" aria-hidden="true">
+        <span class="sticker-icon">🩺</span>
+        <span class="sticker-initials">PH</span>
+      </div>
+      <p>Loading compassionate care...</p>
+    </div>
+  </div>
+  <header class="top-nav">
+    <div class="logo">Pak<span>Health</span> Connect</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#find-doctors">Find Doctors</a>
+      <a href="#specialties">Specialties</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="open-auth" data-modal="patient-login">Login / Signup</a>
+    </nav>
+    <button class="mobile-menu" id="mobileMenuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="index.html">Home</a>
+    <a href="#find-doctors">Find Doctors</a>
+    <a href="#specialties">Specialties</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="#" class="open-auth" data-modal="patient-login">Login / Signup</a>
+  </div>
+
+  <section class="hero" data-animate>
+    <div class="hero-video-placeholder"></div>
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="https://videos.pexels.com/video-files/3045163/3045163-hd_1920_1080_25fps.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Trusted Pakistani Healthcare</p>
+      <h1>Reliable Online Doctor Appointments for Everyone.</h1>
+      <p class="subtext">Find trusted Pakistani doctors and book your checkup instantly.</p>
+      <div class="hero-actions">
+        <button class="btn primary open-auth" data-modal="patient-signup">Sign Up as Patient</button>
+        <button class="btn ghost open-auth" data-modal="doctor-login">Doctor Login</button>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="find-doctors" class="search-section card" data-animate>
+      <h2>Find a Trusted Pakistani Doctor</h2>
+      <form id="searchForm">
+        <div class="form-group">
+          <label for="specialtySelect">Specialty</label>
+          <select id="specialtySelect" required>
+            <option value="">Select specialty</option>
+            <option value="Cardiologist">Cardiology</option>
+            <option value="Dermatologist">Dermatology</option>
+            <option value="Pediatrician">Pediatrics</option>
+            <option value="Neurologist">Neurology</option>
+            <option value="ENT Specialist">ENT</option>
+            <option value="Orthopedic Surgeon">Orthopedics</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="citySelect">City</label>
+          <select id="citySelect" required>
+            <option value="">Select city</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Islamabad">Islamabad</option>
+            <option value="Faisalabad">Faisalabad</option>
+            <option value="Rawalpindi">Rawalpindi</option>
+            <option value="Peshawar">Peshawar</option>
+          </select>
+        </div>
+        <button type="submit" class="btn primary full-width">Search</button>
+      </form>
+      <div id="searchResults" class="search-results"></div>
+    </section>
+
+    <section class="features" data-animate>
+      <div class="section-header">
+        <h2>Why Patients Trust PakHealth Connect</h2>
+        <p>Secure, transparent, and personalized care for every Pakistani family.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8">
+              <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+              <path d="M16 2v4M8 2v4M3 10h18"></path>
+            </svg>
+          </div>
+          <h3>Online Booking</h3>
+          <p>Schedule appointments with leading hospitals and clinics in seconds.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8">
+              <path d="M12 2l9 4v6c0 5-3.8 9.4-9 10-5.2-.6-9-5-9-10V6l9-4z"></path>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+          </div>
+          <h3>Verified Doctors</h3>
+          <p>All doctors are PMDC verified with strong patient satisfaction scores.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8">
+              <path d="M12 21c-4.5-4-9-6.8-9-11.3A4.7 4.7 0 0 1 7.7 5c1.7 0 2.9.8 4.3 2.5C13.4 5.8 14.6 5 16.3 5A4.7 4.7 0 0 1 21 9.7C21 14.2 16.5 17 12 21z"></path>
+            </svg>
+          </div>
+          <h3>Trusted Specialists</h3>
+          <p>Access experienced specialists across 20+ medical specialties.</p>
+        </article>
+        <article class="feature-card">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8">
+              <path d="M18 14V9a6 6 0 0 0-12 0v5l-2 2v1h16v-1z"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+          </div>
+          <h3>Smart Reminders</h3>
+          <p>Automated SMS and email reminders ensure you never miss a visit.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="specialties" class="specialties card" data-animate>
+      <div class="section-header">
+        <h2>Popular Specialties</h2>
+        <p>Browse expert doctors by specialty.</p>
+      </div>
+      <div class="specialty-grid">
+        <div class="specialty-card">Cardiology</div>
+        <div class="specialty-card">Dermatology</div>
+        <div class="specialty-card">Pediatrics</div>
+        <div class="specialty-card">Neurology</div>
+        <div class="specialty-card">ENT</div>
+        <div class="specialty-card">Orthopedics</div>
+      </div>
+    </section>
+
+    <section class="featured-doctors" data-animate>
+      <div class="section-header">
+        <h2>Featured Pakistani Doctors</h2>
+        <p>Meet experienced specialists with excellent patient ratings.</p>
+      </div>
+      <div class="doctor-grid" id="featuredDoctors"></div>
+    </section>
+
+    <section class="testimonials card" data-animate>
+      <div class="section-header">
+        <h2>Pakistani Patients Love Us</h2>
+        <p>Authentic reviews from patients across Karachi, Lahore, and beyond.</p>
+      </div>
+      <div class="testimonial-grid" id="testimonialGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="logo">Pak<span>Health</span> Connect</div>
+        <p>Connecting Pakistani families with compassionate doctors nationwide.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <path d="M16 11.37a4 4 0 1 1-2.94-2.94"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2c-1.1 0-2 .9-2 2v7h-4v-14h4v2.1"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQs</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#find-doctors">Find Doctors</a>
+        <a href="#" class="open-auth" data-modal="patient-login">Patient Login</a>
+        <a href="#" class="open-auth" data-modal="doctor-login">Doctor Login</a>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Email address" required>
+          <button class="btn primary full-width">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright">© 2025 PakHealth Connect. All rights reserved.</p>
+  </footer>
+
+  <div id="modalContainer"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
